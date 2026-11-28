@@ -2,6 +2,7 @@
 layout: about
 title: about
 permalink: /
+hide_publication_date: true
 
 profile:
   align: right
@@ -70,7 +71,7 @@ Please feel free to contact me via email: hub24@m.fudan.edu.cn.
   <div class="current-research-copy">
     <h3>Cognitive Strategies for Long-Horizon Embodied Tasks</h3>
     <p>One direction of my brain-inspired research draws on cognitive strategies for solving
-    long tasks. We developed TEEM, a task-guided, goal-directed visual evidence memory module
+    long tasks. We developed <a href="https://blackhole-h.github.io/TEEM/" target="_blank" rel="noopener">TEEM</a>, a task-guided, goal-directed visual evidence memory module
     for temporal VLA models. A VLM first decomposes each task into subtasks and targets. During
     execution, motion and interaction events propose candidate observations, which TEEM filters
     by target quality and sparsity. Integrated through an existing temporal VLA memory interface,

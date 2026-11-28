@@ -135,11 +135,11 @@
       {% capture entrytype %}{% endcapture %}
     {% endif %}
     {% assign entrymonth = '' %}
-    {% if entry.month %}
+    {% if entry.month and page.hide_publication_date != true %}
       {% capture entrymonth %}{{ " " }}{{ entry.month | capitalize }}{% endcapture %}
     {% endif %}
     {% assign entryyear = '' %}
-    {% if entry.year %}
+    {% if entry.year and page.hide_publication_date != true %}
       {% capture entryyear %}{{ " " }}{{ entry.year }}{% endcapture %}
     {% endif %}
     {% if entry.location %}
@@ -150,9 +150,12 @@
     {% endif %}
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
-    <div class="periodical">
-      {{ periodical | strip }}
-    </div>
+    {% assign periodical_text = periodical | strip %}
+    {% if periodical_text != '' %}
+      <div class="periodical">
+        {{ periodical_text }}
+      </div>
+    {% endif %}
     <div class="periodical">
       {{ entry.note | strip }}
     </div>
