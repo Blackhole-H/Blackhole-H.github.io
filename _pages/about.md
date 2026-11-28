@@ -20,9 +20,7 @@ latest_posts:
 
 {% include site-extras.html %}
 
-I am a Ph.D. student at the College of Computer Science and Artificial Intelligence, Fudan
-University. My research interests lie in <strong>Brain-Inspired Computing and Intelligence</strong>,
-with a focus on <strong>Spiking Neural Networks</strong> and <strong>Embodied Intelligence</strong>.
+I am a Ph.D. student at the College of Computer Science and Artificial Intelligence, Fudan University. I received my undergraduate degree in Physics from ECUST. Inspired by the emergent intelligence of large language models, I transitioned to computer science for my Ph.D. My research interests lie in Brain-Inspired Computing and Intelligence.
 
 I am still exploring the research questions I wish to pursue in the long term, and I would be
 delighted to connect with researchers who share these interests and can offer guidance,
@@ -70,19 +68,25 @@ Please feel free to contact me via email: hub24@m.fudan.edu.cn.
 
 <div class="current-research-feature">
   <div class="current-research-copy">
-    <p>I am exploring <strong>event-lifecycle memory</strong> for long-horizon embodied
-    intelligence: how agents can identify, preserve, and retrieve task-relevant evidence
-    after it is no longer visible in the current observation.</p>
+    <h3>Cognitive Strategies for Long-Horizon Embodied Tasks</h3>
+    <p>One direction of my brain-inspired research draws on cognitive strategies for solving
+    long tasks. We developed TEEM, a task-guided, goal-directed visual evidence memory module
+    for temporal VLA models. A VLM first decomposes each task into subtasks and targets. During
+    execution, motion and interaction events propose candidate observations, which TEEM filters
+    by target quality and sparsity. Integrated through an existing temporal VLA memory interface,
+    TEEM improves task success without model fine-tuning.</p>
   </div>
   <div class="current-research-media">
-    {% include figure.liquid path="/assets/img/event_memory.jpg" class="current-research-image rounded z-depth-1" zoomable=true alt="Conceptual illustration of event-lifecycle memory for long-horizon embodied intelligence" %}
-    <p class="figure-caption">An event-lifecycle memory preserves task-relevant evidence across interaction.</p>
+    {% include figure.liquid path="/assets/img/teem_method.png" class="current-research-image rounded z-depth-1" zoomable=true alt="TEEM overview showing task-guided evidence planning, event-driven candidate sampling, and integration with temporal VLA memory" %}
+    <p class="figure-caption">TEEM combines task-guided evidence planning with event-driven visual evidence sampling.</p>
   </div>
 </div>
 
 <div class="current-research-feature">
   <div class="current-research-copy">
-    <p>I am exploring how neural circuits mapped in
+    <h3>Neural Circuit Principles for Agile Embodied Control</h3>
+    <p>A second direction looks for more direct, circuit-level inspiration. I am exploring how
+    neural circuits mapped in
     <a href="https://www.janelia.org/project-team/flyem/male-cns-connectome" target="_blank" rel="noopener">MaleCNS</a>
     support agile flight, and whether their sensorimotor computations can help quadruped
     robots learn rapid turning, obstacle avoidance, and recovery.</p>

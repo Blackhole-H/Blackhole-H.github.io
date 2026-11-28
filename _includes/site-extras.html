@@ -149,6 +149,15 @@ new page, include this file so the footer styling applies. {%- endcomment -%}
     font-size: 0.88rem;
   }
 
+  html[data-theme="dark"] .publications .publication-title a,
+  html[data-theme="dark"] .publications .publication-title a:visited {
+    color: #d9e6f5;
+  }
+  html[data-theme="dark"] .publications .publication-title a:hover,
+  html[data-theme="dark"] .publications .publication-title a:focus-visible {
+    color: #8bc4d2;
+  }
+
   .intro-contact {
     display: flex;
     flex-wrap: wrap;
@@ -205,6 +214,12 @@ new page, include this file so the footer styling applies. {%- endcomment -%}
   }
   .current-research-copy p:last-child {
     margin-bottom: 0;
+  }
+  .current-research-copy h3 {
+    margin: 0 0 0.65rem;
+    font-size: 1.08rem;
+    font-weight: 600;
+    color: #1b3a6b;
   }
   .current-research-media {
     width: 100%;
@@ -302,5 +317,8 @@ new page, include this file so the footer styling applies. {%- endcomment -%}
   }
   html[data-theme="dark"] .figure-caption {
     color: #9da4ac;
+  }
+  html[data-theme="dark"] .current-research-copy h3 {
+    color: #a8c0e0;
   }
 </style>
