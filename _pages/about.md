@@ -78,7 +78,7 @@ Please feel free to contact me via email: hub24@m.fudan.edu.cn.
     TEEM improves task success without model fine-tuning.</p>
   </div>
   <div class="current-research-media">
-    {% include figure.liquid path="/assets/img/teem_method.png" class="current-research-image rounded z-depth-1" zoomable=true alt="TEEM overview showing task-guided evidence planning, event-driven candidate sampling, and integration with temporal VLA memory" %}
+    {% include figure.liquid path="/assets/img/teem_method.jpg" class="current-research-image rounded z-depth-1" zoomable=true alt="TEEM overview showing task-guided evidence planning, event-driven candidate sampling, and integration with temporal VLA memory" %}
     <p class="figure-caption">TEEM combines task-guided evidence planning with event-driven visual evidence sampling.</p>
   </div>
 </div>
