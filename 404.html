@@ -218,17 +218,8 @@
   }
 
   .current-research-feature {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1.75rem;
-    align-items: center;
-    margin: 1rem 0 2rem;
-  }
-  @media (min-width: 768px) {
-    .current-research-feature {
-      grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.92fr);
-      gap: 2rem;
-    }
+    display: block;
+    margin: 1.5rem 0 2.5rem;
   }
   .current-research-copy p:last-child {
     margin-bottom: 0;
@@ -241,8 +232,8 @@
   }
   .current-research-media {
     width: 100%;
-    max-width: 520px;
-    justify-self: end;
+    max-width: none;
+    margin-top: 1.25rem;
   }
   .current-research-media figure {
     margin: 0;
@@ -251,7 +242,7 @@
     display: block;
     width: 100%;
     height: auto;
-    max-height: 310px;
+    max-height: none;
     object-fit: contain;
     background: #f4f7f7;
     border: 1px solid #e5e4de;
@@ -277,8 +268,7 @@
       max-height: 220px;
     }
     .current-research-media {
-      max-width: none;
-      justify-self: stretch;
+      margin-top: 1rem;
     }
   }
 
